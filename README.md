@@ -1,30 +1,46 @@
-## Hi there, I'm Aayush Khatiwada👋
+# Hi there, I'm Aayush Khatiwada 👋
 
-<!--
-#Computer engineer (B.E., Tribhuvan University) with a Master of Computer Science, based in **Kathmandu, Nepal**. I write C++ and Python, and I'm looking for an entry-level software developer role.
+Computer Engineering graduate from Tribhuvan University and Master of Computer Science from Lincoln University College, Malaysia (CGPA: 3.96/4.00).
 
-## What I've worked on
+My research interests lie at the intersection of vehicular networks, cybersecurity, distributed systems and machine learning.
 
-- **Energy-Aware SDN for 5G Vehicular Networks** (Master's thesis, 2026): compared AODV, standard SDN and energy-aware SDN in NS-3.41 (C++) across four Kathmandu road layouts using SUMO/OpenStreetMap mobility. In simulation, energy-aware SDN used 11–20% less energy at junctions and 12–31% less on the corridor than AODV.
-- **Game bot for Need for Speed: Most Wanted** (2018, team of 3): OpenCV screen reading plus an AlexNet-style CNN in TensorFlow that predicts steering.
-- **Fighting game in Unreal Engine 4** (2019, team of 4): built the game mechanics and levels with Blueprints; a teammate built the Q-learning bot.
-- **FEMIS e-Governance consulting** (2026): wrote the software requirements specification for Nepal's Department of Foreign Employment.
+## Research Interests
 
-## Skills
+- Vehicular networks and V2X communication
+- Secure and resilient distributed systems
+- Software-defined networking
+- Learning-based network optimization
+- Autonomous systems and cooperative perception
 
-![C++]
-![Python]
-![TensorFlow]
-![OpenCV]
+## Selected Research and Projects
 
-Also: NumPy, Pandas, NS-3, SUMO. Game dev at an introductory level: Unreal Engine (Blueprints), SDL2, raylib, Godot.
+- **[Energy-Aware SDN for Vehicular Networks](https://github.com/A4yush/ea-sdn-vanet-ns3)** — Master's thesis (2026). Comparative evaluation of AODV and OLSR-based SDN approximations using NS-3.41, SUMO and OpenStreetMap-derived road geometries in Kathmandu. Includes simulation code, analysis scripts and documented methodological limitations.
+- **[LiDAR Simulation](https://github.com/A4yush/lidarsim)** — Ongoing C++ project exploring LiDAR simulation and V2X cooperative perception.
+- **[EEG Inner Speech Decoding](https://github.com/A4yush/eeg-inner-speech-pytorch)** — Experimental machine learning project using PyTorch.
+- **Autonomous Driving in a Virtual Environment (2018)** — Team project using OpenCV, TensorFlow and convolutional neural networks for steering prediction.
+- **Intelligent Game Characters (2019)** — Team project involving combat mechanics and reinforcement learning in Unreal Engine 4.
+- **FEMIS e-Governance Consulting (2026)** — Software requirements specification for Nepal's Department of Foreign Employment.
 
 ## Publications
 
-- C. Pokhrel and A. Khatiwada, "Implementing Autonomous Driving System in a Virtual Environment," *Advances in Engineering and Technology*, vol. 2, no. 1, pp. 77–85, 2022. [DOI](https://doi.org/10.3126/aet.v2i01.50448)
-- C. Pokhrel and A. Khatiwada, "Deep Q-Learning for Intelligent Non-Playable Characters in Combat Games," SSRN, 2023.
+1. C. Pokhrel and A. Khatiwada, "Implementing Autonomous Driving System in a Virtual Environment," *Advances in Engineering and Technology*, vol. 2, no. 1, pp. 77–85, 2022. [DOI](https://doi.org/10.3126/aet.v2i01.50448)
+2. C. Pokhrel and A. Khatiwada, "Deep Q-Learning for Intelligent Non-Playable Characters in Combat Games," SSRN, 2023.
 
-## Find me
+## Technical Skills
 
-[ORCID: 0000-0002-0726-2527](https://orcid.org/0000-0002-0726-2527) · shkhtwd@gmail.com
--->
+- **Languages:** C++, Python
+- **Network Simulation:** NS-3, SUMO, OpenStreetMap
+- **Machine Learning:** PyTorch, TensorFlow, OpenCV
+- **Data Analysis:** NumPy, Pandas
+- **Game Development:** Unreal Engine, Godot, SDL2, raylib (introductory)
+
+## Current Research Direction
+
+I am interested in investigating how learning-based network controllers can improve energy efficiency while remaining resilient to adversarial information and unreliable components in connected vehicular systems.
+
+Several repositories contain ongoing experiments and are under active development.
+
+## Contact
+
+- [ORCID: 0000-0002-0726-2527](https://orcid.org/0000-0002-0726-2527)
+- Email: shkhtwd@gmail.com
